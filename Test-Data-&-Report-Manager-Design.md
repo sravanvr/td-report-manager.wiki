@@ -1,7 +1,7 @@
 Welcome to the td-report-manager wiki!
 Test Data Manager allows you access test data from Excel files with extensions XLS, XLSX and CSV.
 
- ![](https://github.com/sravanvr/images/blob/master/excel)
+ ![](https://github.com/sravanvr/images/blob/master/tdmanager.png)
  
 You need to pass row number and column number to Test Data Manager in order to retrieve test data or write test data back to the test data sheet.
  
